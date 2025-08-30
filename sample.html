@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopSphere — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Top utility header -->
+  <header class="topbar" role="banner" aria-label="Global">
+    <div class="topbar__inner">
+      <a class="logo" href="/" aria-label="ShopSphere Home">
+        <img src="logo.svg" alt="ShopSphere" height="28">
+      </a>
+
+      <button class="deliver-to" aria-haspopup="dialog" aria-expanded="false">
+        <span class="deliver-to__label">Deliver to</span>
+        <span class="deliver-to__value">Select location</span>
+      </button>
+
+      <form class="search" role="search" aria-label="Sitewide">
+        <label class="visually-hidden" for="search-input">Search products</label>
+        <select class="search__category" aria-label="Category">
+          <option value="all" selected>All</option>
+          <option>Electronics</option>
+          <option>Home & Kitchen</option>
+          <option>Fashion</option>
+          <option>Beauty</option>
+          <option>Books</option>
+          <option>Grocery</option>
+        </select>
+        <input id="search-input" class="search__input" type="search" placeholder="Search ShopSphere" />
+        <button class="search__submit" type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <nav class="account-nav" aria-label="Account">
+        <button class="account-nav__item" aria-haspopup="menu" aria-expanded="false">
+          <span class="small">Hello, sign in</span>
+          <strong>Account & Lists</strong>
+        </button>
+        <a class="account-nav__item" href="#">
+          <span class="small">Returns</span>
+          <strong>& Orders</strong>
+        </a>
+        <a class="cart" href="#" aria-label="Cart, 0 items">
+          🛒 <span class="cart__count" aria-hidden="true">0</span>
+          <span class="cart__label">Cart</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Secondary nav -->
+    <div class="subnav" role="navigation" aria-label="Departments">
+      <button class="hamburger" aria-haspopup="menu" aria-expanded="false">☰ All</button>
+      <ul class="subnav__links">
+        <li><a href="#">Today's Deals</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Mobiles</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Beauty</a></li>
+        <li><a href="#">Books</a></li>
+        <li><a href="#">Customer Service</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Promotional hero -->
+    <section class="hero" aria-label="Featured promotions">
+      <div class="hero__slide" style="--bg:url(hero-summer.jpg)">
+        <div class="hero__content">
+          <h1>Big Festive Sale</h1>
+          <p>Up to 60% off Electronics & Appliances</p>
+          <a class="btn btn--primary" href="#">Shop deals</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Four-up promo panels -->
+    <section class="promos" aria-label="Quick promos">
+      <article class="promo">
+        <h2>Top picks for home</h2>
+        <img src="promo-home.jpg" alt="Home essentials">
+        <a href="#" class="promo__link">Shop now</a>
+      </article>
+      <article class="promo">
+        <h2>Up to 70% off fashion</h2>
+        <img src="promo-fashion.jpg" alt="Clothing and accessories">
+        <a href="#" class="promo__link">Explore</a>
+      </article>
+      <article class="promo">
+        <h2>Appliances under ₹9999</h2>
+        <img src="promo-appliances.jpg" alt="Kitchen appliances">
+        <a href="#" class="promo__link">See more</a>
+      </article>
+      <article class="promo">
+        <h2>Sign in for best experience</h2>
+        <a href="#" class="btn btn--secondary">Sign in securely</a>
+        <a href="#" class="promo__link">Create account</a>
+      </article>
+    </section>
+
+    <!-- Personalized carousel -->
+    <section class="carousel" aria-label="Inspired by your browsing">
+      <div class="carousel__header">
+        <h2>Inspired by your browsing</h2>
+        <a href="#" class="carousel__seeall">See more</a>
+      </div>
+      <div class="carousel__track" data-carousel>
+        <!-- Repeat item -->
+        <article class="product">
+          <img src="p1.jpg" alt="Wireless earbuds with ANC">
+          <h3 class="product__title">AeroPods Pro ANC</h3>
+          <div class="price">
+            <span class="price__current">₹4,499</span>
+            <span class="price__strike">₹7,999</span>
+            <span class="badge badge--deal">44% off</span>
+          </div>
+          <div class="meta">
+            <span class="rating" aria-label="4.3 out of 5 stars">★★★★☆</span>
+            <span class="prime">Prime</span>
+          </div>
+        </article>
+        <!-- ... more items -->
+      </div>
+      <button class="carousel__nav prev" aria-label="Previous">‹</button>
+      <button class="carousel__nav next" aria-label="Next">›</button>
+    </section>
+
+    <!-- Deals grid -->
+    <section class="deals" aria-label="Today’s deals">
+      <div class="deals__header">
+        <h2>Today’s deals</h2>
+        <a href="#">All deals</a>
+      </div>
+      <div class="deals__grid">
+        <article class="deal">
+          <img src="d1.jpg" alt="Air fryer 5L digital">
+          <h3>Air Fryer 5L Digital</h3>
+          <div class="price">
+            <span class="price__current">₹5,299</span>
+            <span class="price__strike">₹9,999</span>
+            <span class="badge badge--deal">47% off</span>
+          </div>
+          <div class="meta">
+            <span class="rating" aria-label="4.1 out of 5 stars">★★★★☆</span>
+            <span class="prime">Prime</span>
+          </div>
+          <a class="deal__cta" href="#">View offer</a>
+        </article>
+        <!-- Repeat 7–12 times for a rich grid -->
+      </div>
+    </section>
+
+    <!-- Best sellers carousel -->
+    <section class="carousel" aria-label="Best sellers">
+      <div class="carousel__header">
+        <h2>Best sellers</h2>
+        <a href="#" class="carousel__seeall">See more</a>
+      </div>
+      <div class="carousel__track" data-carousel>
+        <!-- Product items... -->
+      </div>
+      <button class="carousel__nav prev" aria-label="Previous">‹</button>
+      <button class="carousel__nav next" aria-label="Next">›</button>
+    </section>
+
+    <!-- Category tiles -->
+    <section class="categories" aria-label="Shop by category">
+      <h2>Shop by category</h2>
+      <div class="categories__grid">
+        <a class="cat" href="#">
+          <img src="c-electronics.jpg" alt="Electronics">
+          <span>Electronics</span>
+        </a>
+        <a class="cat" href="#">
+          <img src="c-fashion.jpg" alt="Fashion">
+          <span>Fashion</span>
+        </a>
+        <a class="cat" href="#">
+          <img src="c-home.jpg" alt="Home & Kitchen">
+          <span>Home & Kitchen</span>
+        </a>
+        <a class="cat" href="#">
+          <img src="c-beauty.jpg" alt="Beauty">
+          <span>Beauty</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <a href="#" class="backtotop">Back to top ↑</a>
+    <div class="footer__links">
+      <div>
+        <h3>Get to Know Us</h3>
+        <ul>
+          <li><a href="#">About ShopSphere</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Make Money</h3>
+        <ul>
+          <li><a href="#">Sell on ShopSphere</a></li>
+          <li><a href="#">Affiliate Program</a></li>
+          <li><a href="#">Advertising</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#">Customer Service</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Preferences</h3>
+        <form class="prefs">
+          <label>
+            Language
+            <select>
+              <option>English</option>
+              <option>हिन्दी</option>
+            </select>
+          </label>
+          <label>
+            Country/Region
+            <select>
+              <option>India</option>
+              <option>United States</option>
+            </select>
+          </label>
+        </form>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <p>© 2025 ShopSphere. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
